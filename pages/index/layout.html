@@ -1,8 +1,22 @@
 <article>
-  <h1 data-cw-meta="title"></h1>
-  <p class="lede"><cw-inline ref="welcome"></cw-inline></p>
-  <section aria-labelledby="reading">
-    <h2 id="reading"><cw-inline ref="reading-heading"></cw-inline></h2>
-    <div data-cw-block="reading"></div>
+  <header class="intro">
+    <p class="eyebrow"><cw-inline ref="role"></cw-inline></p>
+    <h1 data-cw-meta="title"></h1>
+    <p class="lede"><cw-inline ref="intro"></cw-inline></p>
+    <p class="location"><cw-inline ref="location"></cw-inline></p>
+    <nav class="contact-links" aria-label="Contact / Contacto / 連絡先">
+      <a href="https://github.com/MiguelX413"><cw-inline ref="github-label"></cw-inline></a>
+      <a href="https://www.linkedin.com/in/miguel-c-recinos"><cw-inline ref="linkedin-label"></cw-inline></a>
+    </nav>
+  </header>
+  <section id="about" aria-labelledby="about-heading">
+    <h2 id="about-heading"><cw-inline ref="about-heading"></cw-inline></h2>
+    <p><cw-inline ref="about-summary"></cw-inline></p>
+    <p><cw-a page="about"><cw-inline ref="about-link"></cw-inline></cw-a></p>
+  </section>
+  <section id="projects" aria-labelledby="projects-heading">
+    <h2 id="projects-heading"><cw-inline ref="projects-heading"></cw-inline></h2>
+    <p><cw-inline ref="projects-summary"></cw-inline></p>
+    <p><cw-a page="projects"><cw-inline ref="projects-link"></cw-inline></cw-a></p>
   </section>
 </article>

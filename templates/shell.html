@@ -7,21 +7,16 @@
   <link rel="stylesheet" href="/public/site.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content / Saltar al contenido</a>
+  <a class="skip" href="#main"><span data-ui-lang="en" lang="en">Skip to content</span><span data-ui-lang="es" lang="es">Saltar al contenido</span><span data-ui-lang="ja" lang="ja"><cw-ruby reading="ほんぶん" optional>本文</cw-ruby>へ<cw-ruby reading="いどう" optional>移動</cw-ruby></span></a>
   <header class="site-header">
-    <a class="wordmark" href="/" data-cw-site="name"></a>
-    <nav aria-label="Pages / Páginas" data-cw-shell="pages"></nav>
+    <a class="wordmark" href="/"><span class="non-japanese-name" data-cw-site="name"></span><span data-ui-lang="ja" lang="ja"><cw-ruby reading="ミゲル">Miguel</cw-ruby> <cw-ruby reading="カルロス">Carlos</cw-ruby> <cw-ruby reading="レシノス">Recinos</cw-ruby></span></a>
+    <nav class="page-nav" aria-label="Pages / Páginas / ページ" data-cw-shell="pages"></nav>
+    <nav class="languages" aria-label="Language / Idioma / 言語" data-cw-shell="languages"></nav>
   </header>
-  <div class="page-frame">
-    <div class="language-panel">
-      <nav class="languages" aria-label="Language / Idioma" data-cw-shell="languages"></nav>
-      <div class="appearance" data-cw-shell="appearance"></div>
-    </div>
-    <main id="main" tabindex="-1" data-cw-shell="main"></main>
-  </div>
+  <main id="main" tabindex="-1" data-cw-shell="main"></main>
   <footer>
-    <p><span data-cw-site="name"></span> · <span lang="en">A place for small stories.</span> / <span lang="es-SV">Un lugar para pequeñas historias.</span></p>
-    <p lang="en">Powered by <a href="https://github.com/MiguelX413/chipawak">Chipāwak</a>.</p>
+    <p><span class="non-japanese-name" data-cw-site="name"></span><span data-ui-lang="ja" lang="ja"><cw-ruby reading="ミゲル">Miguel</cw-ruby> <cw-ruby reading="カルロス">Carlos</cw-ruby> <cw-ruby reading="レシノス">Recinos</cw-ruby></span> · <span data-ui-lang="en" lang="en">Northern California</span><span data-ui-lang="es" lang="es">Norte de California</span><span data-ui-lang="ja" lang="ja"><cw-ruby reading="きた" optional>北</cw-ruby>カリフォルニア</span></p>
+    <div class="appearance" data-cw-shell="appearance"></div>
   </footer>
 </body>
 </html>
