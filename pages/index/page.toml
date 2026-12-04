@@ -1,0 +1,11 @@
+[translations.en]
+title = "A place for small stories"
+
+[translations.es]
+title = "Un lugar para pequeñas historias"
+
+[translations.ja]
+title_html = '<cw-ruby reading="ちい" optional>小</cw-ruby>さな<cw-ruby reading="ものがたり" optional>物語</cw-ruby>のための<cw-ruby reading="ばしょ" optional>場所</cw-ruby>'
+
+[translations.ko-Kore]
+title_html = '작은 이야기를 위한 <cw-ruby reading="공간" optional>空間</cw-ruby>'

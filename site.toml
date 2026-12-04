@@ -1,0 +1,4 @@
+name = "Paper & Ink"
+default_language = "en"
+bind = "127.0.0.1:3000"
+# base_url = "https://example.com"
