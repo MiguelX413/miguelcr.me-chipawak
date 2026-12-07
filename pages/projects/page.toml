@@ -1,8 +1,17 @@
 [translations.en]
 title = "Projects"
+description = "Explore metamod-sdk-rs, a Rust SDK for GoldSrc Metamod plugins, and Ogre, Miguel Carlos Recinos’s programming language project."
+image = "/public/social-preview.png"
+image_alt = "Miguel Carlos Recinos’s MCR logo"
 
 [translations.es]
 title = "Proyectos"
+description = "Conoce metamod-sdk-rs, un SDK en Rust para plugins de Metamod para GoldSrc, y Ogre, el proyecto de lenguaje de programación de Miguel Carlos Recinos."
+image = "/public/social-preview.png"
+image_alt = "Logotipo MCR de Miguel Carlos Recinos"
 
 [translations.ja]
 title = "プロジェクト"
+description = "GoldSrc向けMetamodプラグインをRustで開発するmetamod-sdk-rsと、プログラミング言語プロジェクトOgreを紹介します。"
+image = "/public/social-preview.png"
+image_alt = "Miguel Carlos RecinosのMCRロゴ"

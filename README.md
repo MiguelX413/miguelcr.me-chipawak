@@ -43,7 +43,7 @@ The site introduces personal interests and two projects:
 [Ogre](https://github.com/MiguelX413/ogre). Update all three translations when
 changing the copy. The public footer has no CMS credit.
 
-`base_url` is set to `https://miguelcr.name` for sitemap and robots URLs.
+`base_url` is set to `https://miguelcr.name` for sitemap, robots, and link-preview URLs.
 This repository contains site content; it requires the Chipāwak server to run.
 
 ## Optional Japanese readings
@@ -60,4 +60,19 @@ Japanese words; leave English names and technical terms without ruby.
 
 
 Miguel’s name keeps always-visible katakana readings in the Japanese content,
-homepage title, header, and footer. Other English terms have no ruby.
+header, and footer. Other English terms have no ruby.
+
+## Link previews
+
+Requires Chipāwak with server-rendered link preview support (commit `6049ce9`
+or later). Each translation in `pages/*/page.toml` supplies a plain-text
+`description`, `image`, and translated `image_alt`. Keep descriptions free of
+ruby markup. Chipāwak renders the sharing metadata automatically; the shell
+does not need manual Open Graph tags.
+
+`public/social-preview.png` is a 1200 × 630 PNG using the MCR logo, shared by all
+pages. The SVG and ICO favicons and Apple touch icon remain separate assets.
+
+Rebuild or upgrade Chipāwak and restart it after updating the site. The latest
+engine also accepts unrelated query parameters, so shared links with tracking
+parameters need no site-specific changes.
