@@ -7,7 +7,7 @@ image_alt = "Miguel Carlos Recinos’s MCR logo"
 [translations.es]
 social_title = "Sobre Miguel Carlos Recinos"
 title = "Sobre mí"
-description = "Sobre Miguel Carlos Recinos: ingeniería de computadoras en San José State University, Rust y Linux, aprendizaje de idiomas, okinawense, latín y cocina."
+description = "Sobre Miguel Carlos Recinos: ingeniería de computadoras en la Universidad Estatal de San José, Rust y Linux, aprendizaje de idiomas, okinawense, latín y cocina."
 image_alt = "Logotipo MCR de Miguel Carlos Recinos"
 
 [translations.ja]
