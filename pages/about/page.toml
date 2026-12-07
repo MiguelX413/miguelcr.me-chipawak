@@ -1,17 +1,17 @@
 [translations.en]
+social_title = "About Miguel Carlos Recinos"
 title = "About me"
 description = "About Miguel Carlos Recinos: computer engineering at San José State University, Rust and Linux, natural language learning, Okinawan, Latin, and cooking."
-image = "/public/social-preview.png"
 image_alt = "Miguel Carlos Recinos’s MCR logo"
 
 [translations.es]
+social_title = "Sobre Miguel Carlos Recinos"
 title = "Sobre mí"
 description = "Sobre Miguel Carlos Recinos: ingeniería de computadoras en San José State University, Rust y Linux, aprendizaje de idiomas, okinawense, latín y cocina."
-image = "/public/social-preview.png"
 image_alt = "Logotipo MCR de Miguel Carlos Recinos"
 
 [translations.ja]
+social_title = "Miguel Carlos Recinos — 自己紹介"
 title_html = '<cw-ruby reading="じこしょうかい" optional>自己紹介</cw-ruby>'
 description = "Miguel Carlos Recinosの自己紹介。サンノゼ州立大学での学び、RustやLinux、沖縄語やラテン語などの自然言語学習、料理について。"
-image = "/public/social-preview.png"
 image_alt = "Miguel Carlos RecinosのMCRロゴ"

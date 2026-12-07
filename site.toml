@@ -3,3 +3,4 @@ default_language = "en"
 bind = "[::]:3000"
 base_url = "https://miguelcr.name"
 show_system_theme = true
+preview_image = "/public/social-preview.png"
