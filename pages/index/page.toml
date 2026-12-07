@@ -1,8 +1,8 @@
 [translations.en]
-title = "Miguel Carlos Recinos"
+title = "Home"
 
 [translations.es]
-title = "Miguel Carlos Recinos"
+title = "Inicio"
 
 [translations.ja]
-title_html = '<cw-ruby reading="ミゲル">Miguel</cw-ruby> <cw-ruby reading="カルロス">Carlos</cw-ruby> <cw-ruby reading="レシノス">Recinos</cw-ruby>'
+title = "ホーム"
