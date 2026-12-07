@@ -1,5 +1,5 @@
 name = "Miguel Carlos Recinos"
 default_language = "en"
-bind = "127.0.0.1:3000"
+bind = "[::]:3000"
 base_url = "https://miguelcr.name"
 show_system_theme = true
