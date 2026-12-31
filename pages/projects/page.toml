@@ -1,17 +1,17 @@
 [translations.en]
-social_title = "Miguel Carlos Recinos — metamod-sdk-rs & Ogre"
+social_title = "Miguel Carlos Recinos — metamod-sdk-rs & Ogre Lite"
 title = "Projects"
-description = "Miguel Carlos Recinos’s projects: metamod-sdk-rs, a Rust SDK for GoldSrc Metamod plugins, and Ogre, a systems programming language."
+description = "Miguel Carlos Recinos’s projects: metamod-sdk-rs, a Rust SDK for GoldSrc Metamod plugins, and Ogre Lite, an experimental programming language."
 image_alt = "Miguel Carlos Recinos’s MCR logo"
 
 [translations.es]
-social_title = "Miguel Carlos Recinos — metamod-sdk-rs y Ogre"
+social_title = "Miguel Carlos Recinos — metamod-sdk-rs y Ogre Lite"
 title = "Proyectos"
-description = "Mis proyectos: metamod-sdk-rs, un SDK en Rust para desarrollar plugins de Metamod para GoldSrc, y Ogre, un lenguaje de programación de sistemas."
+description = "Mis proyectos: metamod-sdk-rs, un SDK en Rust para desarrollar plugins de Metamod para GoldSrc, y Ogre Lite, un lenguaje de programación experimental."
 image_alt = "Logotipo MCR de Miguel Carlos Recinos"
 
 [translations.ja]
-social_title = "Miguel Carlos Recinos — metamod-sdk-rsとOgre"
+social_title = "Miguel Carlos Recinos — metamod-sdk-rsとOgre Lite"
 title = "プロジェクト"
-description = "GoldSrc向けのMetamodプラグインをRustで開発するためのSDK、metamod-sdk-rsと、自作のプログラミング言語Ogreを紹介します。"
+description = "GoldSrc向けのMetamodプラグインをRustで開発するためのSDK、metamod-sdk-rsと、開発中の実験的なプログラミング言語Ogre Liteを紹介します。"
 image_alt = "Miguel Carlos RecinosのMCRロゴ"
